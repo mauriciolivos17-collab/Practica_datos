@@ -1,4 +1,4 @@
-from personas import Estudiante, Profesor
+from personas import *
 from registro import RegistroPersonas
 
 
@@ -11,6 +11,7 @@ def menu():
         print("2. Agregar profesor")
         print("3. Mostrar registros")
         print("4. Borrar persona por documento")
+        print("5. modificar documento")
         print("0. Salir")
         
 
@@ -45,6 +46,18 @@ def menu():
                 print("\nPersona borrada correctamente.\n")
             else:
                 print("\nNo se encontró una persona con ese documento.\n")
+        elif opcion == "5":
+            documento = input("ingrese documento a persona a modficar:")
+
+            if registro.modificar(documento):
+                print("persona modficada correctamente")
+
+            else:
+                print("persona no se pudo modficar")
+
+            
+
+
 
         elif opcion == "0":
             print("Saliendo...")
